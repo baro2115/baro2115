@@ -23,9 +23,9 @@ I build backend systems and mobile apps, with an emphasis on clean REST APIs, re
 
 ## Featured Projects
 
-### [DormHub](https://github.com/BaroNguyen11/DormHub)
-A dormitory management system covering room allocation, student records, contracts, and payments.
-`Java` `Spring Boot` `PostgreSQL`
+### [Point Meeting](https://github.com/baro2115/meeting-point)
+A system for routing and recommending optimal meeting points for groups, based on actual travel times and the Pareto fairness criterion, within the urban transport network of Ho Chi Minh City.
+`Python` `NextJs`
 
 ### [Document-Storage-AI](https://github.com/BaroNguyen11/Document-Storage-AI)
 Document storage application with AI-assisted features.
