@@ -38,4 +38,4 @@ A Flappy Bird game clone built in Java.
 ## Contact
 
 - Email: [bao927471@gmail.com](mailto:bao927471@gmail.com)
-- LinkedIn: [add your link here](https://www.linkedin.com/in/your-id)
+- LinkedIn: [](https://www.linkedin.com/in/your-id)
